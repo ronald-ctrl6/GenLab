@@ -1,0 +1,15 @@
+# Salida de compilación (CMake / Visual Studio / Ninja)
+build/
+out/
+cmake-build-*/
+
+# Archivos del IDE
+.vs/
+.vscode/
+*.user
+
+# Binarios y objetos
+*.exe
+*.obj
+*.pdb
+*.ilk
